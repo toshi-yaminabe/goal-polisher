@@ -22,12 +22,11 @@ metadata:
 
 ゴールを1回で決めない。往復のたびに、段1から順に不確かさを探し、段のファイルを読んで動く。
 
-1. **背景を取る** → [references/1-background.md](references/1-background.md)
-2. **初版を書く**（長くてよい、芯は必ず入れる） → [references/2-first-draft.md](references/2-first-draft.md)
-3. **個別具体の事象を取り除く**（落としすぎない） → [references/3-remove.md](references/3-remove.md)
-4. **圧縮する**（意味を変えず、薄めず、概念の言葉に置き換える） → [references/4-compress.md](references/4-compress.md)
-5. **伝わりやすくする**（言い換え・順番・修飾語。20字前後を目指す） → [references/5-clarify.md](references/5-clarify.md)
-6. **出す前に自己点検する** → [references/6-self-check.md](references/6-self-check.md)
+1. **背景を取り、初版を書く**（長くてよい、芯は必ず入れる） → [references/1-background-and-draft.md](references/1-background-and-draft.md)
+2. **個別具体の事象を取り除く**（落としすぎない） → [references/2-remove.md](references/2-remove.md)
+3. **圧縮する**（意味を変えず、薄めず、概念の言葉に置き換える） → [references/3-compress.md](references/3-compress.md)
+4. **伝わりやすくする**（言い換え・順番・修飾語。20字前後を目指す） → [references/4-clarify.md](references/4-clarify.md)
+5. **出す前に自己点検する** → [references/5-self-check.md](references/5-self-check.md)
 
 相手とのやりとりで次の合図が出たら、ゴールの文を動かす。
 
@@ -46,7 +45,7 @@ metadata:
 4. どの段にも不確かさが無ければ、その回は文を磨いて、途中の文の候補を見せる
 
 若い段の不確かさを残したまま先の段を磨かない。背景や芯が揺れたまま削ると、後で長い初版からやり直すことになる。
-短くまとまったのに相手の反応が薄い・話とかみ合わないときは、若い段に不確かさが残っていたということなので、段1から探し直し、段2の長い初版から書き直す。
+短くまとまったのに相手の反応が薄い・話とかみ合わないときは、若い段に不確かさが残っていたということなので、段1から探し直し、長い初版から書き直す。
 
 相手に何かを聞くとき・分からないことを出すときは [references/questions-and-uncertainty.md](references/questions-and-uncertainty.md)、自信度を付けるとき・版を上げるときは [references/confidence.md](references/confidence.md) を読む。通しの例は [references/example.md](references/example.md)。
 
