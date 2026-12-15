@@ -8,15 +8,15 @@ AI と一緒に決めるゴール・目的・価値・課題を、長い初版�
 
 ## 使い方
 
-[Agent Skills](https://agentskills.io/specification) の形式（`SKILL.md` ＋ `assets/`）で書いてあります。
+[Agent Skills](https://agentskills.io/specification) の形式（`SKILL.md` ＋ `references/` ＋ `assets/`）で書いてあります。
 
 - Claude Code: `goal-polisher` フォルダごと `~/.claude/skills/` に置きます。ゴールを決める場面で自動で使われます。「goal-polisher でゴールを決めて」と頼んでも動きます。
-- ほかの AI: `goal-polisher/SKILL.md` の本文を、AI への指示に貼ってください。
+- ほかの AI: `goal-polisher` フォルダのファイルをまとめて渡してください。貼り付ける場合は、`SKILL.md` の本文に続けて `references/` の中身も貼ります。磨き方の詳しい手順は `references/` にあるので、`SKILL.md` だけでは足りません。
 - ゴールを書く場所が決まっていなければ、`goal-polisher/assets/goal-template.md` の欄を使ってください。
 
 ## ファイル
 
-- `goal-polisher/SKILL.md` ― 説明と基本の動き（フェーズの流れ・毎回の自己点検・どのフェーズでも気を付けること・出す形）
+- `goal-polisher/SKILL.md` ― 説明と基本の動き（フェーズの流れ・毎回の自己点検・見せ方・どのフェーズでも気を付けること）
 - `goal-polisher/references/` ― 始め（背景と初版）とフェーズごとのやり方（1 取り除く／2 圧縮／3 伝わりやすく）と、質問・不確かさ、自信度・版、例
 - `goal-polisher/assets/goal-template.md` ― ゴール・版・自信度・版の記録・残る不確かさを書く欄
 
