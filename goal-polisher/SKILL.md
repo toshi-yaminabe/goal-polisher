@@ -57,7 +57,7 @@ metadata:
 
 ### 4. 見せて、選んでもらう
 
-- [assets/goal-template.md](assets/goal-template.md) の欄で見せる。磨いたときは、途中の文の候補を複数並べ、候補ごとに残るもの・落ちるものを添える
+- [assets/goal-template.md](assets/goal-template.md) の欄で見せる（版の上げ方は [references/confidence.md](references/confidence.md)）。磨いたときは、途中の文の候補を複数並べ、候補ごとに残るもの・落ちるものを添える
 - 相手が選ぶまで、その先を磨かない。1回に磨くのは1つのフェーズだけ
 - 消せずに残った不確かさと、推測で埋めた仮定は、事実と混ぜずに「残る不確かさ」の欄に書く
 - 文から外したものは、捨てずに「ゴール補足」へ移す
