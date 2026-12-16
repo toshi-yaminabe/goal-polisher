@@ -4,7 +4,7 @@ description: AI と一緒に決めるゴール・目的・価値・課題を、�
 license: MIT
 metadata:
   author: toshi-yaminabe
-  version: "1.0"
+  version: "1.1"
 ---
 
 # goal-polisher — ゴールを削って、核を見つける
@@ -48,8 +48,8 @@ metadata:
 
 - **直し方が決まっている** → そのフェーズのやり方で磨く
   1. 個別具体の事象を取り除く → [references/1-remove.md](references/1-remove.md)
-  2. 圧縮する → [references/2-compress.md](references/2-compress.md)
-  3. 伝わりやすくする → [references/3-clarify.md](references/3-clarify.md)
+  2. 言葉の順番を入れ替える → [references/2-reorder.md](references/2-reorder.md)
+  3. 圧縮する → [references/3-compress.md](references/3-compress.md)
 - **決めきれない（不確かさ）** → 次の順で消す
   1. これまでの会話の相手の言葉と、調べものから確定できないかを検討する
   2. 確定できたら解消し、根拠にした言葉をそのまま書き添えて、点検に戻る

@@ -6,6 +6,8 @@ AI と一緒に決めるゴール・目的・価値・課題を、長い初版�
 
 スローガン・キャッチコピー・芸術的な文章には向きません。
 
+手順を例つきで説明した記事: [言いたいことは慎重に削ると20文字になる](https://note.com/toshi_yaminabe/n/nedad8ea30cc3)
+
 ## 使い方
 
 [Agent Skills](https://agentskills.io/specification) の形式（`SKILL.md` ＋ `references/` ＋ `assets/`）で書いてあります。
@@ -17,7 +19,7 @@ AI と一緒に決めるゴール・目的・価値・課題を、長い初版�
 ## ファイル
 
 - `goal-polisher/SKILL.md` ― 基本の動き（書く・点検する・確かめるか磨く・見せる）と、どの工程でも見る所
-- `goal-polisher/references/` ― 工程ごとのやり方（始め／1 取り除く／2 圧縮する／3 伝わりやすくする）、質問の仕方、自信度と版、例
+- `goal-polisher/references/` ― 工程ごとのやり方（始め／1 取り除く／2 入れ替える／3 圧縮する）、質問の仕方、自信度と版、例
 - `goal-polisher/assets/goal-template.md` ― ゴール・版・自信度・版の記録・残る不確かさを書く欄
 
 ## 20字の出典
